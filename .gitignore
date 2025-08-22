@@ -1,0 +1,43 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments / env files
+.venv/
+.env
+*.env
+
+# OS / Editor
+.DS_Store
+.vscode/
+
+# Jupyter checkpoints (keep notebooks themselves tracked)
+.ipynb_checkpoints/
+
+# Model weights & large artifacts
+# (Prevent committing large binary training outputs)
+*.pth
+*.pt
+
+# Serialized experiment artifacts
+*.pkl
+*.joblib
+
+# Logs & intermediate training dirs
+*.log
+logs/
+model/**/logs/
+
+# Generated graph/data caches
+model/**/graph_data/
+
+# Specific project artifacts
+model/ports.log
+
+# Results data files (uncomment selectively if you want to exclude)
+# *.csv
+
+# If you later decide to version control a specific file pattern above,
+# prepend with ! to negate, e.g.:
+# !keep_this_model.pth
