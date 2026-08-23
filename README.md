@@ -1,6 +1,6 @@
 # GALATEA
 
-*__G__raph-based __A__nalysis and __L__earning with __A__quatic __T__elemetry for __E__nvironmental __A__ssessment*
+<i><b>G</b>raph-based <b>A</b>nalysis and <b>L</b>earning with <b>A</b>quatic <b>T</b>elemetry for <b>E</b>nvironmental <b>A</b>ssessment</i>
 
 Graph neural networks for predicting biochemical oxygen demand (BOD) in freshwater from
 low-cost sensor data. GALATEA pairs graph-based matrix factorization, which imputes the
