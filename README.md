@@ -1,6 +1,6 @@
 # GALATEA
 
-*Graph-Based Analysis and Learning with Aquatic Telemetry for Environmental Assessment*
+*__G__raph-based __A__nalysis and __L__earning with __A__quatic __T__elemetry for __E__nvironmental __A__ssessment*
 
 Graph neural networks for predicting biochemical oxygen demand (BOD) in freshwater from
 low-cost sensor data. GALATEA pairs graph-based matrix factorization, which imputes the
